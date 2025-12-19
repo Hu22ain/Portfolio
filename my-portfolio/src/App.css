@@ -1,0 +1,115 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+:root{
+  --token-8a5aed97-0fbb-494d-9588-32d7b5895c8c: #0f1d26;
+  --token-88ccf9b2-6590-403f-aee9-7948860edcbd: #0d0d0d;
+  --primary-font :  "Open Sauce Two", "Open Sauce Two Placeholder", sans-serif;
+  --color1: #b3b3b3
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a{
+  text-decoration: none;
+  color: var(--color1);
+  font-weight:500;
+}
+body{
+  font-family: var(--primary-font);
+}
+h1{
+  font-family: "Manrope", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  color: var(--color1);
+  font-size: 45px;
+  letter-spacing: -1.9px;
+}
+
+.hero-section{
+  height: 100vh;
+  position: relative;
+  background: radial-gradient(46% 50% at 50% 29.6%,var(--token-8a5aed97-0fbb-494d-9588-32d7b5895c8c,#021c21)0%,var(--token-88ccf9b2-6590-403f-aee9-7948860edcbd,#0d0d0d)100%);
+}
+.Navbar{
+  position:sticky;
+  top: 0;
+  backdrop-filter: blur(45px);
+  background-color: transparent;
+  box-shadow: 1px 1px 10px 4px rgb(12, 11, 11);
+}
+
+.Navbar >ul {
+  display: flex;
+  z-index: 199;
+  list-style: none;
+  gap: 20px;
+  font-size: 18px;
+  height: 70px;
+  justify-content: center;
+  align-items: center;
+ 
+  
+}
+.Navbar >ul> li{
+  height: 30px;
+  padding: 05px 15px 0 15px;
+  border-radius: 30px;
+  transition: all 0.5s ease;
+}
+.Navbar >ul> li >a:hover{
+  color: white;
+  
+}
+.active {
+  background-color: #b8b8b81a;
+  color: rgb(255, 255, 255);
+}
+
+
+
+/* Hero Section */
+
+.hero-inner-div{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  /* border: 2px solid salmon; */
+
+}
+.hero-img{
+  height: 160px;
+  width: 160px;
+  border: 0;
+  border-radius: 100px;
+}
+.hero-text{
+  margin-top: 30px;
+  width: 60vw;
+  text-align: center;
+  line-height: 55px;
+  /* border: 2px solid salmon; */
+
+}
+
+.keywords{
+  
+
+  margin-top: 20px;
+}
+.keywords > ul{
+  font-family: "Manrope", sans-serif;
+  display: flex;
+  color: var(--color1);
+  font-size: 16px;
+  font-weight: 600;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+}
